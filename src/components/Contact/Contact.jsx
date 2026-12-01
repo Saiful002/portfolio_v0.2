@@ -182,6 +182,7 @@ export default function Contact() {
                     <input
                       type="text"
                       required
+                      suppressHydrationWarning
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="Your name"
@@ -196,6 +197,7 @@ export default function Contact() {
                     <input
                       type="email"
                       required
+                      suppressHydrationWarning
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="Your email address"
@@ -210,6 +212,7 @@ export default function Contact() {
                   </label>
                   <input
                     type="text"
+                    suppressHydrationWarning
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     placeholder="e.g. Shopify Store Development / Next.js Project"
@@ -223,6 +226,7 @@ export default function Contact() {
                   </label>
                   <textarea
                     required
+                    suppressHydrationWarning
                     rows={4}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}

@@ -106,7 +106,7 @@ export const projectsData = [
   {
     id: "dsa-visualizer",
     title: "DSA Visualizer : Interactive Data Structures & Algorithms Learning Platform",
-    category: "Frontend / Educational Platform",
+    category: "Full Stack",
     description:
       "An interactive Data Structures and Algorithms visualization platform designed to help users learn complex DSA concepts through animated visual representations, step-by-step execution, and practical code examples.",
 
@@ -143,6 +143,21 @@ export const projectsData = [
     image: "/images/Sybratic Wellness Lab Showcase.png",
     liveUrl: "https://sybratic-swz6zhx4.myshopify.com/",
     storePassword: "1", // Store password for Shopify protected storefront (replaces GitHub URL)
+    password: "1",
+    featured: true
+  },
+  {
+    id: "arvex-streetwear-shopify",
+    title: "ARVEX - Streetwear & Footwear Shopify Store",
+    category: "Shopify",
+    description:
+      "Custom Shopify streetwear and athletic footwear storefront featuring a bold editorial homepage, interactive Shop the Look section, multi-angle product gallery, size & color selectors, and customer review breakdowns.",
+    longDescription:
+      "A bespoke Shopify e-commerce storefront built for ARVEX, a modern streetwear and performance footwear brand. The store includes a high-contrast editorial hero section, Men's and Women's collection showcases, an announcement bar ticker, an interactive lookbook, and conversion-focused product detail pages with multi-angle galleries, interactive size guides, variant swatches, tabbed product specifications, verified customer reviews, and dynamic 'You May Also Like' product recommendations.",
+    technologies: ["Shopify", "Liquid", "JavaScript", "CSS", "Custom Theme"],
+    image: "/images/ARVEX.png",
+    liveUrl: "https://arvex-jzrc4uwt.myshopify.com/",
+    storePassword: "1",
     password: "1",
     featured: true
   }

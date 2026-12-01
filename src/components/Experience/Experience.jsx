@@ -25,21 +25,24 @@ export default function Experience() {
             key={exp.id}
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
-            whileHover={{ y: -8, scale: 1.015 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: index * 0.1 }}
             className="relative group flex items-center"
           >
             {/* Horizontal Line Connecting Timeline to Card */}
-            <div className="absolute -left-[29px] sm:-left-[37px] top-1/2 -translate-y-1/2 w-7 sm:w-9 h-[2px] bg-accent/30 group-hover:bg-accent transition-colors" />
+            <div className="absolute -left-[29px] sm:-left-[37px] top-1/2 -translate-y-1/2 w-[29px] sm:w-[37px] h-[2px] bg-accent/30 group-hover:bg-accent transition-colors pointer-events-none" />
 
-            {/* Vertically Centered Timeline Dot */}
-            <div className="absolute -left-[39px] sm:-left-[47px] top-1/2 -translate-y-1/2 w-4 sm:w-5 h-4 sm:h-5 rounded-full bg-[#12141a] border-2 border-accent flex items-center justify-center group-hover:scale-125 transition-transform z-10">
+            {/* Vertically Centered Timeline Dot (pinned to vertical timeline line) */}
+            <div className="absolute -left-[29px] sm:-left-[37px] top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 sm:w-5 h-4 sm:h-5 rounded-full bg-[#12141a] border-2 border-accent flex items-center justify-center group-hover:scale-125 transition-transform z-10 pointer-events-none">
               <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-accent" />
             </div>
 
             {/* Experience Card */}
-            <div className="w-full p-4 sm:p-6 rounded-2xl card-hover-effect flex flex-col gap-3 sm:gap-4 cursor-pointer">
+            <motion.div
+              whileHover={{ y: -6, scale: 1.012 }}
+              transition={{ duration: 0.25 }}
+              className="w-full p-4 sm:p-6 rounded-2xl card-hover-effect flex flex-col gap-3 sm:gap-4 cursor-pointer"
+            >
               {/* Header Row: Responsive stacking on mobile */}
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 border-b border-white/5 pb-3">
                 <div>
@@ -86,7 +89,7 @@ export default function Experience() {
                   </span>
                 ))}
               </div>
-            </div>
+            </motion.div>
           </motion.div>
         ))}
       </div>
