@@ -40,7 +40,7 @@ export default function Sidebar() {
           <div className="relative w-full h-full rounded-full overflow-hidden bg-zinc-900 z-10">
             <Image
               src="/images/dp.jpg"
-              alt={personalDetails.name}
+              alt="Saiful Kabir Chowdhury – Full Stack & Shopify Developer"
               fill
               sizes="(max-width: 768px) 160px, 160px"
               priority
@@ -77,9 +77,13 @@ export default function Sidebar() {
 
         {/* Name & Animated Title */}
         <div className="flex flex-col gap-1.5 items-center w-full">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-            Hi, I&apos;m <span className="text-gradient-silver">{personalDetails.name.split(' ')[0]}</span>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+            Hi, I&apos;m <span className="text-gradient-silver">{personalDetails.name}</span>
           </h1>
+
+          <p className="text-xs sm:text-sm font-semibold text-zinc-300 tracking-wide">
+            {personalDetails.title}
+          </p>
 
           <div className="h-7 flex items-center justify-center gap-1.5 text-sm sm:text-base font-bold text-[#8c9aa7]">
             <span className="text-white">A</span>
@@ -117,7 +121,7 @@ export default function Sidebar() {
             href={personalDetails.resumeUrl}
             download="Saiful_Kabir_Chowdhury_Resume.pdf"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="w-full py-3 px-4 rounded-2xl bg-zinc-900 border border-white/10 text-white font-bold text-xs uppercase tracking-wider hover:border-accent hover:bg-zinc-800 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2"
           >
             <Download className="w-4 h-4 text-accent shrink-0" />
@@ -142,7 +146,7 @@ export default function Sidebar() {
                 key={social.name}
                 href={social.url}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-xl bg-zinc-900/90 border border-white/10 text-[#8c9aa7] hover:text-accent hover:border-accent hover:bg-accent/10 transition-all flex items-center justify-center"
                 aria-label={social.name}
               >

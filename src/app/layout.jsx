@@ -24,27 +24,19 @@ export const metadata = {
   },
 
   description:
-    "Saiful Kabir Chowdhury is a Full Stack Developer and Shopify Expert specializing in modern, responsive, SEO-friendly, and high-performance web applications and eCommerce solutions.",
+    "Saiful Kabir Chowdhury is a Full Stack Developer & Shopify Expert building fast, conversion-focused Shopify stores and Next.js web apps for global clients.",
 
   keywords: [
     "Saiful Kabir Chowdhury",
-    "Saiful Kabir",
     "Full Stack Developer",
-    "Full Stack Developer Bangladesh",
-    "Web Developer Bangladesh",
     "Shopify Developer",
-    "Shopify Developer Bangladesh",
-    "WordPress Developer",
-    "WordPress Developer Bangladesh",
+    "Shopify Expert",
+    "Shopify Store Developer",
     "Next.js Developer",
     "React Developer",
-    "JavaScript Developer",
-    "Frontend Developer",
-    "Backend Developer",
-    "eCommerce Developer",
-    "Freelance Web Developer",
-    "Web Application Developer",
-    "Portfolio Saiful Kabir Chowdhury",
+    "Remote Full Stack & Shopify Developer",
+    "Freelance Shopify Developer",
+    "Hire Shopify Developer",
   ],
 
   authors: [
@@ -60,7 +52,7 @@ export const metadata = {
   category: "technology",
 
   alternates: {
-    canonical: "https://saifulkabirchowdhury.vercel.app/",
+    canonical: "/",
   },
 
   robots: {
@@ -78,18 +70,17 @@ export const metadata = {
   openGraph: {
     title: "Saiful Kabir Chowdhury | Full Stack & Shopify Developer",
     description:
-      "Full Stack, Shopify, and WordPress Developer building modern, responsive, SEO-friendly, and high-performance websites and web applications.",
-    url: "https://saifulkabirchowdhury.vercel.app/",
+      "Saiful Kabir Chowdhury is a Full Stack Developer & Shopify Expert building fast, conversion-focused Shopify stores and Next.js web apps for global clients.",
+    url: "https://saifulkabirchowdhury.vercel.app",
     siteName: "Saiful Kabir Chowdhury",
     type: "website",
     locale: "en_US",
-
     images: [
       {
         url: "/images/dp.jpg",
         width: 1200,
         height: 630,
-        alt: "Saiful Kabir Chowdhury - Full Stack & Shopify Developer",
+        alt: "Saiful Kabir Chowdhury – Full Stack & Shopify Developer",
       },
     ],
   },
@@ -98,7 +89,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Saiful Kabir Chowdhury | Full Stack & Shopify Developer",
     description:
-      "Full Stack, Shopify, and WordPress Developer specializing in modern web applications and eCommerce solutions.",
+      "Saiful Kabir Chowdhury is a Full Stack Developer & Shopify Expert building fast, conversion-focused Shopify stores and Next.js web apps for global clients.",
     images: ["/images/dp.jpg"],
   },
 
@@ -113,8 +104,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`dark ${spaceGrotesk.variable} ${plusJakarta.variable}`}>
-      <body className="bg-[#070709] text-zinc-100 antialiased selection:bg-purple-500 selection:text-white">
+    <html lang="en" suppressHydrationWarning className={`dark ${spaceGrotesk.variable} ${plusJakarta.variable}`}>
+      <body suppressHydrationWarning className="bg-[#070709] text-zinc-100 antialiased selection:bg-purple-500 selection:text-white">
         <SmoothScroll>
           <CustomCursor />
           {children}

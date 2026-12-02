@@ -1,12 +1,11 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import { Briefcase, CheckCircle2, Users, Code } from 'lucide-react';
 import { personalDetails, statItems } from '@/data/portfolioData';
 
 const statIcons = [Briefcase, CheckCircle2, Users, Code];
 
 export default function About() {
+  const aboutParagraphs = personalDetails.longAboutParagraphs || [personalDetails.longAbout];
+
   return (
     <section id="about" className="relative p-5 sm:p-8 rounded-3xl bg-[#12141a]/90 backdrop-blur-xl border border-white/10 shadow-2xl flex flex-col gap-6 sm:gap-8 w-full max-w-full box-border">
       {/* Section Header */}
@@ -22,7 +21,9 @@ export default function About() {
 
       {/* Main About Text */}
       <div className="flex flex-col gap-4 text-[#8c9aa7] text-sm sm:text-base leading-relaxed font-normal">
-        <p>{personalDetails.longAbout}</p>
+        {aboutParagraphs.map((paragraph, index) => (
+          <p key={index}>{paragraph}</p>
+        ))}
       </div>
 
       {/* Highlights Grid (4 Clean Items) */}

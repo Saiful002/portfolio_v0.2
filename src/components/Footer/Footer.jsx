@@ -1,5 +1,3 @@
-'use client';
-
 import { personalDetails } from '@/data/portfolioData';
 
 export default function Footer() {

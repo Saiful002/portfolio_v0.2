@@ -2,9 +2,10 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Key, Copy, Check } from 'lucide-react';
+import { ExternalLink, Key, Copy, Check, ArrowUpRight } from 'lucide-react';
 import Image from 'next/image';
-import { projectsData } from '@/data/portfolioData';
+import Link from 'next/link';
+import { projectsData } from '@/data/projects';
 import { GithubIcon } from '../SocialIcons/SocialIcons';
 
 function StorePasswordBadge({ password }) {
@@ -37,20 +38,17 @@ function StorePasswordBadge({ password }) {
     <button
       type="button"
       onClick={handleCopy}
-      title="Store Password (Click to copy)"
-      className="group/pwd inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-zinc-950/80 hover:bg-zinc-900 border border-white/10 hover:border-accent/40 text-xs font-medium text-zinc-300 hover:text-white transition-all cursor-pointer shadow-sm select-none"
+      title={`Store Password: ${password} (Click to copy)`}
+      className="group/pwd inline-flex items-center gap-1 px-2 py-1 rounded-xl bg-zinc-950/80 hover:bg-zinc-900 border border-white/10 hover:border-accent/40 text-[11px] font-medium text-zinc-300 hover:text-white transition-all cursor-pointer shadow-sm select-none whitespace-nowrap shrink-0"
     >
-      <Key className="w-3.5 h-3.5 text-accent group-hover/pwd:rotate-12 transition-transform" />
-      <span className="text-[11px] text-[#8c9aa7] font-medium">Password:</span>
-      <span className="px-1.5 py-0.5 rounded-md bg-zinc-900 font-mono text-accent font-bold tracking-wider text-[11px] border border-white/10 group-hover/pwd:border-accent/30">
+      <Key className="w-3 h-3 text-accent group-hover/pwd:rotate-12 transition-transform shrink-0" />
+      <span className="text-[11px] text-[#8c9aa7] font-medium">Pass:</span>
+      <span className="px-1.5 py-0.5 rounded-md bg-zinc-900 font-mono text-accent font-bold tracking-wider text-[10px] border border-white/10 group-hover/pwd:border-accent/30">
         {password}
       </span>
-      <span className="ml-0.5 text-zinc-400 group-hover/pwd:text-white transition-colors">
+      <span className="text-zinc-400 group-hover/pwd:text-white transition-colors">
         {copied ? (
-          <span className="inline-flex items-center gap-0.5 text-[10px] text-emerald-400 font-semibold">
-            <Check className="w-3 h-3 text-emerald-400" />
-            <span>Copied!</span>
-          </span>
+          <Check className="w-3 h-3 text-emerald-400" />
         ) : (
           <Copy className="w-3 h-3 group-hover/pwd:text-accent transition-colors" />
         )}
@@ -116,7 +114,7 @@ export default function Portfolio() {
               <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden bg-zinc-950 mb-3.5">
                 <Image
                   src={project.image}
-                  alt={project.title}
+                  alt={project.imageAlt || project.title}
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -150,16 +148,16 @@ export default function Portfolio() {
               </div>
 
               {/* Action Links */}
-              <div className="pt-3 border-t border-white/5 flex items-center justify-between gap-2 flex-wrap sm:flex-nowrap">
+              <div className="pt-3 border-t border-white/5 flex items-center justify-between gap-1.5 flex-wrap sm:flex-nowrap">
                 {project.githubUrl ? (
                   <a
                     href={project.githubUrl}
                     target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#8c9aa7] hover:text-white transition-colors"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#8c9aa7] hover:text-white transition-colors whitespace-nowrap shrink-0"
                   >
-                    <GithubIcon className="w-3.5 h-3.5 text-accent" />
-                    <span>Source Code</span>
+                    <GithubIcon className="w-3.5 h-3.5 text-accent shrink-0" />
+                    <span>Code</span>
                   </a>
                 ) : (project.storePassword || project.password) ? (
                   <StorePasswordBadge password={project.storePassword || project.password} />
@@ -167,17 +165,27 @@ export default function Portfolio() {
                   <div />
                 )}
 
-                {project.liveUrl && project.liveUrl !== '#' ? (
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-accent text-[#08090b] text-xs font-bold uppercase tracking-wider shadow-md hover:scale-105 transition-all ml-auto sm:ml-0"
+                <div className="flex items-center gap-1.5 ml-auto shrink-0">
+                  <Link
+                    href={`/projects/${project.slug}`}
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-zinc-900 border border-white/10 hover:border-accent/60 text-white text-[11px] font-semibold hover:text-accent transition-all whitespace-nowrap"
                   >
-                    <span>Live Demo</span>
-                    <ExternalLink className="w-3 h-3" />
-                  </a>
-                ) : null}
+                    <span>Case Study</span>
+                    <ArrowUpRight className="w-3 h-3 text-accent shrink-0" />
+                  </Link>
+
+                  {project.liveUrl && project.liveUrl !== '#' ? (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-accent text-[#08090b] text-[11px] font-bold uppercase tracking-wider shadow-md hover:scale-105 transition-all whitespace-nowrap"
+                    >
+                      <span>Live</span>
+                      <ExternalLink className="w-3 h-3 shrink-0" />
+                    </a>
+                  ) : null}
+                </div>
               </div>
             </motion.div>
           ))}

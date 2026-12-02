@@ -1,3 +1,5 @@
+export { projectsData } from './projects';
+
 export const personalDetails = {
   name: "Saiful Kabir Chowdhury",
   title: "Full Stack & Shopify Developer",
@@ -7,7 +9,13 @@ export const personalDetails = {
     "Quick Learner"
   ],
   bio: "Passionate and experienced Full Stack & E-commerce Developer. With a strong foundation in modern web technologies, I craft sleek, high-performing web applications and custom e-commerce stores that blend visual excellence with seamless functionality.",
-  longAbout: "Hello there! I'm Saiful Kabir Chowdhury, a dedicated Full Stack Web Developer and CSE Student. I specialize in building end-to-end web applications, custom Shopify themes, and bespoke WordPress solutions. My focus is on creating exceptional user experiences powered by clean code, intuitive UI/UX design, and dynamic animations. Whether crafting custom React/Next.js platforms or building high-converting Shopify storefronts, I turn complex ideas into digital reality.",
+  longAbout:
+    "Hello! I'm Saiful Kabir Chowdhury, a Full Stack Developer and Shopify Expert helping businesses, e-commerce brands, and startup founders worldwide build fast, reliable digital products remotely.",
+  longAboutParagraphs: [
+    "Hello! I'm Saiful Kabir Chowdhury, a freelance and remote Full Stack Developer and Shopify Expert with a Computer Science & Engineering background. I specialize in building high-converting Shopify stores, custom Shopify Liquid themes, and modern full-stack web applications powered by Next.js, React, Node.js, and SQL/NoSQL databases.",
+    "I partner remotely with e-commerce brands, agencies, and founders worldwide to turn ambitious product ideas into scalable storefronts and custom web platforms. Whether you need to hire a Shopify Developer for a bespoke storefront, custom theme sections, and app integrations, or a Next.js Developer to architect an end-to-end SaaS or business web app, I bring clean engineering and product-minded execution to every build.",
+    "My approach focuses on three fundamentals: blazing-fast performance, SEO-friendly architecture, and conversion-focused user experiences. From Core Web Vitals optimization and responsive mobile-first layouts to intuitive checkout flows and maintainable codebases, I craft digital experiences designed to grow your business long after launch."
+  ],
   email: "csaifulkabir@gmail.com",
   location: "Dhaka, Bangladesh",
   resumeUrl: "/cv/Updated resume.pdf",
@@ -25,7 +33,8 @@ export const servicesData = [
     id: "shopify",
     title: "Shopify Development",
     iconName: "ShoppingBag",
-    description: "Bespoke Shopify theme development, custom Liquid coding, store setup, app integration, and conversion optimization.",
+    description:
+      "End-to-end Shopify store development for international e-commerce brands—covering bespoke Shopify themes, custom Liquid coding, third-party app integrations, and conversion rate optimization built for speed and sales.",
     features: ["Custom Liquid Themes", "Mobile-First Storefronts", "App & Payment Integration", "Speed & Core Web Vitals Optimization"],
     popular: true
   },
@@ -33,7 +42,8 @@ export const servicesData = [
     id: "fullstack",
     title: "Full Stack Development",
     iconName: "Code2",
-    description: "End-to-end web application development using React, Next.js, Node.js, Express, MongoDB, and JavaScript.",
+    description:
+      "Scalable, SEO-friendly web applications built with Next.js, React, TypeScript, Node.js, Express, MongoDB, and SQL—engineered for remote teams and founders who need clean architecture from database to UI.",
     features: ["Next.js App Router", "REST & GraphQL APIs", "Database Architecture", "Secure Authentication & Payments"],
     popular: true
   }
@@ -77,89 +87,6 @@ export const skillCategories = [
       { name: "Figma", level: 85 },
       { name: "Vercel & Netlify", level: 90 }
     ]
-  }
-];
-
-export const projectsData = [
-  {
-    id: "unisync-campus-room-booking",
-    title: "UniSync : Campus Room Booking Platform",
-    category: "Full Stack",
-    description:
-      "A full-stack campus room booking and scheduling platform designed for university students, faculty, and administrators. It provides real-time room availability, reservation management, booking history, administrator support, and an integrated AI assistant.",
-    longDescription:
-      "UniSync is a modern university campus room booking and management platform built to simplify classroom, seminar room, and lab reservations. Users can check live room availability, select booking dates, submit reservation requests, track approved or pending bookings, contact administrators, and use the integrated AI chatbot for room and schedule-related assistance. The platform also includes a dedicated admin portal for managing rooms, users, reservations, pending requests, and overall booking activity through a centralized dashboard.",
-    technologies: [
-      "Next.js",
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
-      "REST API",
-      "SQL",
-      "Vercel"
-    ],
-    image: "/images/UniSync Neon Campus Booking Platform.png",
-    liveUrl: "https://uni-sync-client-seven.vercel.app/",
-    githubUrl: "https://github.com/Saiful002/UniSync",
-    featured: true
-  },
-  {
-    id: "dsa-visualizer",
-    title: "DSA Visualizer : Interactive Data Structures & Algorithms Learning Platform",
-    category: "Full Stack",
-    description:
-      "An interactive Data Structures and Algorithms visualization platform designed to help users learn complex DSA concepts through animated visual representations, step-by-step execution, and practical code examples.",
-
-    longDescription:
-      "DSA Visualizer is an interactive learning platform built to make Data Structures and Algorithms easier to understand through visual demonstrations. Users can explore and visualize core concepts such as sorting algorithms, searching algorithms, data structures, graph algorithms, pathfinding, recursion, dynamic programming, and algorithm complexity. The platform focuses heavily on interactive animations so users can observe how each algorithm works step by step instead of relying only on theoretical explanations. It also includes supporting theory, pseudocode, complexity analysis, and implementation examples to help users strengthen their problem-solving and algorithmic thinking skills.",
-
-    technologies: [
-      "Next.js",
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
-      "Data Structures",
-      "Algorithms",
-      "Algorithm Visualization",
-      "Vercel"
-    ],
-
-    image: "/images/Neon DSA Visualizer Dashboard.jpg",
-
-    liveUrl: "https://dsa-visualizer-002.vercel.app/",
-
-    githubUrl:
-      "https://github.com/Saiful002/Dsa-Visualizer/tree/main/dsa_visualizer",
-
-    featured: true
-  },
-  {
-    id: "sybratic-wellness-shopify",
-    title: "Sybratic Wellness - Shopify Store",
-    category: "Shopify",
-    description: "Custom Shopify wellness and supplement store featuring a product recommendation quiz, detailed product pages, responsive layouts, and a clean healthcare-focused shopping experience.",
-    longDescription: "A custom Shopify e-commerce store developed for Sybratic Wellness with a professional health and supplement-focused design. The store includes an interactive product quiz system, custom product layouts, wellness benefit sections, testimonials, FAQs, product recommendations, responsive mobile optimization, and conversion-focused shopping functionality.",
-    technologies: ["Shopify", "Liquid", "JavaScript", "CSS"],
-    image: "/images/Sybratic Wellness Lab Showcase.png",
-    liveUrl: "https://sybratic-swz6zhx4.myshopify.com/",
-    storePassword: "1", // Store password for Shopify protected storefront (replaces GitHub URL)
-    password: "1",
-    featured: true
-  },
-  {
-    id: "arvex-streetwear-shopify",
-    title: "ARVEX - Streetwear & Footwear Shopify Store",
-    category: "Shopify",
-    description:
-      "Custom Shopify streetwear and athletic footwear storefront featuring a bold editorial homepage, interactive Shop the Look section, multi-angle product gallery, size & color selectors, and customer review breakdowns.",
-    longDescription:
-      "A bespoke Shopify e-commerce storefront built for ARVEX, a modern streetwear and performance footwear brand. The store includes a high-contrast editorial hero section, Men's and Women's collection showcases, an announcement bar ticker, an interactive lookbook, and conversion-focused product detail pages with multi-angle galleries, interactive size guides, variant swatches, tabbed product specifications, verified customer reviews, and dynamic 'You May Also Like' product recommendations.",
-    technologies: ["Shopify", "Liquid", "JavaScript", "CSS", "Custom Theme"],
-    image: "/images/ARVEX.png",
-    liveUrl: "https://arvex-jzrc4uwt.myshopify.com/",
-    storePassword: "1",
-    password: "1",
-    featured: true
   }
 ];
 
