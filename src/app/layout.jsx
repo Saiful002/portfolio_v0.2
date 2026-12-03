@@ -92,14 +92,6 @@ export const metadata = {
       "Saiful Kabir Chowdhury is a Full Stack Developer & Shopify Expert building fast, conversion-focused Shopify stores and Next.js web apps for global clients.",
     images: ["/images/dp.jpg"],
   },
-
-  icons: {
-    icon: [
-      { url: "/images/favicon.png", type: "image/png" },
-    ],
-    shortcut: "/images/favicon.png",
-    apple: "/images/favicon.png",
-  },
 };
 
 export default function RootLayout({ children }) {

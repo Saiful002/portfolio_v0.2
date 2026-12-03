@@ -47,8 +47,9 @@ const structuredData = {
     {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
-      name: 'Saiful Kabir Chowdhury | Full Stack & Shopify Developer',
-      url: SITE_URL,
+      name: 'Saiful Kabir Chowdhury',
+      alternateName: ['Saiful Kabir', 'SKC Portfolio'],
+      url: `${SITE_URL}/`,
       author: {
         '@id': `${SITE_URL}/#person`,
       },
